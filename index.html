@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Webpage</title>
+</head>
+<body>
+    <h1> Formation HTML by TheOdinProject </h1>
+    <h2> Titre </h2>
+    <h3> Je peux intégrer 6 tailles de titre différentes grâce aux balises "< h1 >,< h2 >,< h3 >,< h4 >,< h5 >,< h6 >" </h3>
+    <h4> Taille 4 </h4>
+    <h5> Taille 5 </h5>
+    <h6> Taille 6 </h6>
+    <h2> Paragraphe </h2>
+    <p> Paragraphe 1 : J'apprends à réaliser des paragraphes avec HTML.</p>
+    <p> Paragraphe 2 : J'utilise la balise "< p >" pour ce faire.</p>
+    <h2> Texte en gras (Bolder text) </h2>
+    <p> Grâce à la balise <strong>"< strong >"</strong> je peux afficher du texte en <strong>gras</strong> </p>
+    <h2> Texte en italique (emphasized text)</h2>
+    <p> Grâce à la balise <em>"< em >"</em> je peux insérer du texte en <em> italique. </em></p>
+    <h2> Commentaire en back HTML non visible en front </h2>
+    <p> J'utilise la balise "< !--" pour ouvrir et "-->" pour fermer. Cette section contient un commentaire qui est bien invisible ici.</p>
+    <!-- Ce contenu est un commentaire qui n'apparaitra pas sur le site-->
+    <h2> Utilisation de "Lorem Ipsum" </h2>
+    <p> Pour travailler la mise en page avec l'écriture du texte, je peux utiliser le <em>type</em> <strong>lorem</strong>. celui ci va générer un texte aléatoire en faux latin.</p>
+    <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi aliquam veniam perspiciatis sapiente aut cumque, non id saepe, laudantium autem nobis rem labore neque. Minus iure officiis quis minima itaque!</p>
+    <h2> Lien de parentalité entre les différents éléments d'un contenu HTML</h2>
+    <p> Tout élément imbriqué <strong>(nested)</strong> dans un autre est son enfant. L'élément dont il est imbriqué est donc son parents. <strong> (parents - childrens)</strong></p>
+    <p> Les éléments imbriqués à la même indentation sont considéré frères et soeurs. <strong> (siblings) </strong> </p>
+    <h2> Listes ordonnés et désordonnés.</h2>
+    <p> Les listes désordonnées sont créées avec la balise <strong> "< ul >"</strong>. </p>
+    <p> Les listes ordonnées sont créées avec la balise <strong> "< ol >"</strong>. </p>
+    <p> Les éléments de la liste sont ajoutés avec la balise <strong> "< li >" </strong>.
+    <ul> Exemple de liste désordonné:
+        <li> Item a</li>
+        <li> Item b</li>
+        <li> Item c</li>
+    </ul>
+    <ol> Exemple de liste ordonné:
+        <li> Item 1</li>
+        <li> Item 2</li>
+        <li> Item 3</li>
+    </ol>
+    <h2> Insertion de lien </h2>
+    <h4> Argument href= </h4>
+    <p> Nous pouvons insérer un lien grâce à la balise <strong> "< a >"</strong>. Attention l'argument <strong> href= </strong> doit se situer dans la balise, comme tout les arguments : "< a href=lien >".</p>
+    <p> Lien classique, s'ouvrant sur la page en cours :</p>
+    <a href="https://www.theodinproject.com/about"> Lien vers The Odin Project</a>
+    <h4> Argument target= </h4>
+    <p> Nous pouvons utiliser l'attribut <strong>"target"</strong> pour choisir la destination d'ouverture du lien. </p>
+    <p> Ici le lien s'ouvrira dans un nouvel onglet car au <strong> target</strong> <em> "_blank"</em>. Soit target="_blank" </p>
+    <h4> Argument rel="noreferrer" </h4>
+    <a href="https://www.theodinproject.com/about" target="_blank" rel="noreferrer"> Lien vers The Odin Project </a>
+    <p> Nous ajoutons également l'argument <strong>rel="noreferrer" </strong> afin d'éviter de partager les informations de la page d'origine. (CyberSécurité) </p>
+    <h4> Les différents liens </h4>
+    <p> Il existe 2 types de lien :</p>
+    <p> <strong> Absolute links </strong> : Lien vers des pages externes au site. Composé ainsi : scheme://domain/path </p>
+    <p> href="https://www.theodinproject.com/about"> Lien vers le site The Odin Project </p>
+    <p> <strong> scheme </strong> = https, <strong> Domain </strong> = www.theodinproject.com, <strong> Path </strong> = About. </p>
+    <p> --- </p>
+    <p> <strong> Relative links </strong> : Lien vers des pages appartenants au site. Composé uniquement du : path</p>
+    <p> href="about.html"> Lien du site The Odin Project vers sa page "About" </p>
+    <p> <strong> Path </strong> = about.html </p>
+    <h2> Insertion d'image </h2>
+    <p> Pour insérer une image j'utiliser la balise <strong> "< img >" </strong>. Cette balise insère un élément vide, elle ne nécessite donc pas d'être fermée.</p>
+    <p> J'insère ensuite l'attribut <strong> "src=" </strong> suivi du lien de l'image. </p>
+    <p> Image avec lien absolu : < img src="https://www.theodinproject.com/mstile-310x310.png"> </p>
+    <img src="https://www.theodinproject.com/mstile-310x310.png" width="100">
+    <p> Image avec lien relatif : < img src="./images/dog.jpg"> </p>
+    <img src="./images/dog.jpg" width="100">
+    <h4> Redimensionner les images </h3>
+    <p> Utilisation des arguments <strong> width="</strong><em>largeur en pixel</em><strong>"</strong> et <strong> height="</strong><em>hauteur en pixel</em><strong>"</strong> avec les liens pour redimensionner les images. </p>
+    <p> Pas d'argument de taille = taille auto </p>
+    <h4> Nom d'image </h3>
+    <p> Nous pouvons nommer une image en insérant l'argument <strong> alt=</strong> <em> "nom de l'image"</em> avec le lien de celle-ci. Utile pour la lecture du code ainsi qu'en cas de non affichage de l'image sur le site. Le nom remplace l'image.</p>
+    <p> Exemple : < img src="./image/dog.jpg" width="100" alt="Photo de chien">. Ici le nom du dossier est incorrect.</p>
+    <img src="./image/dog.jpg" width="100" alt="Photo de chien">
+    <h2>Commiter efficacement</h2>
+    <h4> 7 régles à retenir. </h4>
+    <ol> 
+        <li> Séparer le titre du corps avec une ligne vide </li>
+        <li> Limiter le titre à 50 caractères et le corps à 72 caractère. </li>
+        <li> Commencer par une majuscule </li>
+        <li> Ne pas terminer par un point </li>
+        <li> Ecrire à l'impératif <em> "add, fix, remove..." </em></li>
+        <li> Expliquer <strong> Pourquoi </strong> et non comment </li>
+        <li> 1 commit = 1 idée. Commiter souvent pour scinder efficacement son avancée </li>
+    </ol>
+    
+</body>
+</html>
